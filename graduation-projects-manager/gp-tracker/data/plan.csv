@@ -1,0 +1,13 @@
+task_id,week,task,due_date,description
+T01,1,Form team and choose topic,2026-11-20,Team names and a one-paragraph idea
+T02,2,Project proposal,2026-11-30,Problem statement and objectives
+T03,4,Literature review (book chapter 2),2026-12-14,At least 10 related works
+T04,6,Requirements and analysis (book chapter 3),2026-12-28,Functional and non-functional requirements
+T05,8,System design,2027-01-11,Architecture and block diagrams
+T06,10,Data and tools preparation,2027-02-08,Dataset or hardware ready
+T07,12,Midterm presentation,2027-02-22,Slides and a first demo
+T08,16,Full implementation,2027-03-22,Working system pushed to GitHub
+T09,19,Testing and results (book chapter 5),2027-04-12,Experiments and evaluation
+T10,22,Project book full draft,2027-05-03,All chapters in one document
+T11,25,Final book and poster,2027-05-24,After supervisor feedback
+T12,27,Final presentation and demo,2027-06-07,Slides and live demo
